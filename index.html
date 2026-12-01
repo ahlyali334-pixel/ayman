@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كل سنة وأنت طيب يا خالي أيمن</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"></div>
+<div class="themes" id="themes" aria-label="ألوان الصفحة"></div>
+<div class="shapes" id="shapes"></div>
+<div class="balloons" id="balloons"></div>
+<canvas id="fx"></canvas>
+
+<button type="button" id="btnMusic" class="music">🎵 شغّل الموسيقى</button>
+
+<main>
+  <section class="hero">
+    <div class="pill reveal">1 ديسمبر 2026</div>
+    <h1 class="title reveal"><span>كل سنة</span> <span>وأنت طيب</span><br><span class="big">يا خالي أيمن</span></h1>
+
+    <div class="gallery">
+    <div class="frame reveal">
+      <div class="ring"></div>
+      <div class="photo"><img src="ayman.jpg" alt="صورة خالي أيمن"></div>
+      <div class="hat"></div>
+      <span class="sticker st1">الأحلى</span>
+      <span class="sticker st2">كل سنة وأنت طيب</span>
+      <span class="sticker st3">🎉</span>
+      <span class="sticker st4">⭐</span>
+      <i class="star s1"></i><i class="star s2"></i><i class="star s3"></i>
+    </div>
+    <div class="frame tall reveal">
+      <div class="ring"></div>
+      <div class="photo"><img src="ayman2.jpg" alt="صورة تانية لخالي أيمن"></div>
+      <span class="sticker st5">نجم الحفلة</span>
+      <i class="star s1"></i><i class="star s2"></i><i class="star s3"></i>
+    </div>
+    </div>
+
+    <div class="actions reveal">
+      <button type="button" id="btnFireworks">ألعاب نارية</button>
+      <button type="button" id="btnConfetti">كونفيتي</button>
+      <button type="button" id="btnBalloons">بلالين</button>
+      <button type="button" id="btnShuffle" class="alt">اخلط الأشكال</button>
+      <button type="button" id="btnWish" class="alt">اعمل أمنية ✨</button>
+    </div>
+    <div class="wishmsg" id="wishmsg" hidden></div>
+    <div class="scroll reveal">انزل تحت، فيه مفاجآت</div>
+  </section>
+
+  <section class="panel reveal">
+    <div class="tag">كلمة من القلب</div>
+    <h2>رسالة من علي</h2>
+    <p>يا خالي، كل سنة وأنت طيب ودايمًا منوّر حياتنا. إنت مش بس خالي، إنت سند لينا كلنا وقدوة في الكلمة والموقف. يارب السنة دي تكون من أحلى سنينك، وتفضل دايمًا بصحة وسعادة وضحكة. بحبك يا أحلى خال.</p>
+  </section>
+
+  <section class="panel center reveal">
+    <div class="tag">مفاجأة 1</div>
+    <h2>انفخ الشموع</h2>
+    <p>دوس على الشمعة أو اضغط "انفخ"، أو سمح للمايك وانفخ بصوتك!</p>
+    <div class="cakewrap">
+      <div class="candles" id="candles">
+        <div class="candle" data-i="0"><i class="flame"></i></div>
+        <div class="candle" data-i="1"><i class="flame"></i></div>
+        <div class="candle" data-i="2"><i class="flame"></i></div>
+        <div class="candle" data-i="3"><i class="flame"></i></div>
+        <div class="candle" data-i="4"><i class="flame"></i></div>
+      </div>
+      <div class="cake"><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div><div class="plate"></div></div>
+    </div>
+    <div class="row">
+      <button type="button" id="btnBlow">انفخ</button>
+      <button type="button" id="btnMic" class="alt">استخدم المايك 🎤</button>
+      <button type="button" id="btnRelight" class="ghost">ولّع تاني</button>
+    </div>
+    <div class="note" id="blowmsg" hidden></div>
+  </section>
+
+  <section class="panel center reveal">
+    <div class="tag">مفاجأة 2</div>
+    <h2>لف العجلة</h2>
+    <p>لف العجلة وشوف إيه الكلمة الحلوة اللي هتطلع لك.</p>
+    <div class="wheelbox">
+      <div class="pointer"></div>
+      <div class="wheel" id="wheel"></div>
+      <button type="button" class="hub" id="btnSpin">لف</button>
+    </div>
+    <div class="note" id="wheelmsg">دوس "لف" وشوف حظك</div>
+  </section>
+
+  <section class="reveal">
+    <div class="tag center">مفاجأة 3</div>
+    <h2 class="center">اقلب الكروت</h2>
+    <div class="flips">
+      <button type="button" class="flip"><span class="face front">اقلبني 1</span><span class="face back">أحلى خال في الدنيا، ومفيش نقاش.</span></button>
+      <button type="button" class="flip"><span class="face front">اقلبني 2</span><span class="face back">ضحكتك بتفرّح البيت كله.</span></button>
+      <button type="button" class="flip"><span class="face front">اقلبني 3</span><span class="face back">وجودك جنبنا أحلى هدية.</span></button>
+      <button type="button" class="flip"><span class="face front">اقلبني 4</span><span class="face back">ربنا يخليك لينا ويسعدك دايمًا.</span></button>
+    </div>
+  </section>
+
+  <section class="panel center reveal">
+    <div class="tag">تمنياتنا</div>
+    <h2>أمنيات ليك</h2>
+    <div class="carousel" id="carousel">
+      <div class="slide on">ربنا يديم عليك الصحة والعافية، ويشيل عنك أي تعب.</div>
+      <div class="slide">كل حاجة تمسها إيدك تنجح، ولمستك تبان في أي شغل.</div>
+      <div class="slide">سنة هادية من غير صداع، وقلب مرتاح وسط أي ضغط.</div>
+      <div class="slide">تفضل دايمًا سند لينا، ومصدر فخر في كل جلسة عيلة.</div>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section class="panel center reveal">
+    <div class="tag">عشان خاطرك</div>
+    <h2>اصطاد التورتة</h2>
+    <p>عندك عشرين ثانية، دوس على أكتر عدد تقدر عليه قبل ما التورتة تهرب!</p>
+    <div class="gamebar"><span>النقاط: <b id="score">0</b></span><span>الوقت: <b id="time">20</b></span><span id="bestWrap" hidden>أعلى نتيجة: <b id="best">0</b></span></div>
+    <div class="arena" dir="ltr">
+      <button type="button" id="gcake" class="gcake" hidden aria-label="تورتة">🎂</button>
+      <button type="button" id="start" class="start">ابدأ اللعبة</button>
+    </div>
+    <div class="note" id="result" hidden></div>
+  </section>
+
+  <footer>اتعملت بحب من علي، 1 ديسمبر 2026</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

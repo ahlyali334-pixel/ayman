@@ -33,23 +33,23 @@ main { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; padding
 @keyframes shimmer { to { background-position: 300% 0; } }
 @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
 
-.frame { position: relative; width: min(320px, 76vw); aspect-ratio: 1 / 1; margin: 18px auto 34px; animation: float 4s ease-in-out infinite; }
-@keyframes float { 0%,100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-12px) rotate(1.5deg); } }
-.ring { position: absolute; inset: -12px; border-radius: 50%; background: conic-gradient(#ff3d81, #ffd23f, #2ed9b8, #6c8cff, #ff3d81); animation: spin 5s linear infinite; box-shadow: 0 8px 30px rgba(229,54,122,.35); }
+.frame { position: relative; width: min(320px, 76vw); aspect-ratio: 1 / 1; margin: 18px auto 34px; animation: float 11s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) rotate(-.7deg); } 50% { transform: translateY(-6px) rotate(.7deg); } }
+.ring { position: absolute; inset: -12px; border-radius: 50%; background: conic-gradient(#ff3d81, #ffd23f, #2ed9b8, #6c8cff, #ff3d81); animation: spin 16s linear infinite; box-shadow: 0 8px 30px rgba(229,54,122,.35); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .photo { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; border: 6px solid #fff; background: #fff; }
 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.hat { position: absolute; top: -52px; left: 50%; margin-left: -40px; width: 0; height: 0; border-left: 40px solid transparent; border-right: 40px solid transparent; border-bottom: 78px solid #ff3d81; transform: rotate(14deg); filter: drop-shadow(0 4px 4px rgba(0,0,0,.2)); animation: wob 2.5s ease-in-out infinite; }
+.hat { position: absolute; top: -52px; left: 50%; margin-left: -40px; width: 0; height: 0; border-left: 40px solid transparent; border-right: 40px solid transparent; border-bottom: 78px solid #ff3d81; transform: rotate(14deg); filter: drop-shadow(0 4px 4px rgba(0,0,0,.2)); animation: wob 7s ease-in-out infinite; }
 .hat::before { content: ""; position: absolute; left: -45px; top: 72px; width: 90px; height: 12px; border-radius: 8px; background: #ffd23f; }
 .hat::after { content: ""; position: absolute; left: -9px; top: -88px; width: 18px; height: 18px; border-radius: 50%; background: #ffd23f; }
 @keyframes wob { 0%,100% { transform: rotate(10deg); } 50% { transform: rotate(18deg); } }
-.sticker { position: absolute; padding: 7px 14px; border-radius: 999px; font-weight: 800; font-size: 14px; color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,.2); animation: wob2 3s ease-in-out infinite; }
+.sticker { position: absolute; padding: 7px 14px; border-radius: 999px; font-weight: 800; font-size: 14px; color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,.2); animation: wob2 8s ease-in-out infinite; }
 .st1 { background: var(--s); bottom: 6%; right: -22px; transform: rotate(-8deg); }
 .st2 { background: #ff7a00; bottom: -18px; left: 8%; transform: rotate(5deg); animation-delay: -1s; font-size: 13px; }
 .st3 { background: #fff; font-size: 26px; padding: 4px 10px; top: 10%; left: -26px; animation-delay: -.5s; }
 .st4 { background: #fff; font-size: 24px; padding: 4px 10px; top: 4%; right: -14px; animation-delay: -1.8s; }
-@keyframes wob2 { 0%,100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(6deg) scale(1.08); } }
-.star { position: absolute; width: 28px; height: 28px; background: #fff; clip-path: polygon(50% 0, 62% 36%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 36%); animation: twinkle 2s ease-in-out infinite; }
+@keyframes wob2 { 0%,100% { transform: rotate(-3deg) scale(1); } 50% { transform: rotate(3deg) scale(1.03); } }
+.star { position: absolute; width: 28px; height: 28px; background: #fff; clip-path: polygon(50% 0, 62% 36%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 36%); animation: twinkle 5s ease-in-out infinite; }
 .s1 { top: 30%; left: -40px; } .s2 { bottom: 30%; right: -42px; animation-delay: -.7s; } .s3 { top: -20px; right: 22%; animation-delay: -1.3s; width: 20px; height: 20px; }
 @keyframes twinkle { 0%,100% { transform: scale(.7) rotate(0); opacity: .6; } 50% { transform: scale(1.2) rotate(30deg); opacity: 1; } }
 
